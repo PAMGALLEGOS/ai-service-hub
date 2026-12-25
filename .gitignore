@@ -1,0 +1,36 @@
+# Secretos: nunca se suben
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+secrets/
+# Python
+__pycache__/
+*.pyc
+.venv/
+.pytest_cache/
+.coverage
+htmlcov/
+coverage.xml
+# Datos locales
+*.db
+# Node / Next
+web/node_modules/
+web/.next/
+web/out/
+# Sistema
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+# Medios pesados y generados del video (se respaldan aparte con su SHA-256)
+video/out/
+# Capturas originales: muestran favoritos y foto de perfil del navegador; se respaldan aparte.
+# En Git van las versiones saneadas de capturas-video/ (generadas por video/tools/prep_capturas.py).
+video/assets/capturas-produccion/
+video/tts/narracion/audio/*.mp3
+video/tts/muestras/
+# Archivos de trabajo
+_para_renombrar/
+.github/workflows/_t.txt

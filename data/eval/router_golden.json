@@ -1,0 +1,352 @@
+[
+ {
+  "id": "GD-001",
+  "text": "No me llegó el depósito de la quincena",
+  "expected_agent": "payroll",
+  "expected_escalation": false,
+  "ambiguous": false
+ },
+ {
+  "id": "GD-002",
+  "text": "¿Cuándo pagan el aguinaldo este año?",
+  "expected_agent": "payroll",
+  "expected_escalation": false,
+  "ambiguous": false
+ },
+ {
+  "id": "GD-003",
+  "text": "Me descontaron más ISR que el mes pasado, ¿por qué?",
+  "expected_agent": "payroll",
+  "expected_escalation": false,
+  "ambiguous": false
+ },
+ {
+  "id": "GD-004",
+  "text": "No aparece mi recibo de nómina de la segunda quincena",
+  "expected_agent": "payroll",
+  "expected_escalation": false,
+  "ambiguous": false
+ },
+ {
+  "id": "GD-005",
+  "text": "Las horas extra de la semana pasada no se reflejaron en mi pago",
+  "expected_agent": "payroll",
+  "expected_escalation": false,
+  "ambiguous": false
+ },
+ {
+  "id": "GD-006",
+  "text": "Mi pago vino incompleto, faltan como 800 pesos",
+  "expected_agent": "payroll",
+  "expected_escalation": false,
+  "ambiguous": false
+ },
+ {
+  "id": "GD-007",
+  "text": "¿Qué significa la clave de deducción 045 en mi recibo?",
+  "expected_agent": "payroll",
+  "expected_escalation": false,
+  "ambiguous": false
+ },
+ {
+  "id": "GD-008",
+  "text": "Necesito reenviar mi CFDI de nómina a mi correo",
+  "expected_agent": "payroll",
+  "expected_escalation": false,
+  "ambiguous": false
+ },
+ {
+  "id": "GD-009",
+  "text": "¿El bono de desempeño se paga en la nómina de marzo?",
+  "expected_agent": "payroll",
+  "expected_escalation": false,
+  "ambiguous": false
+ },
+ {
+  "id": "GD-010",
+  "text": "Me pagaron menos días de vacaciones de los que tomé",
+  "expected_agent": "payroll",
+  "expected_escalation": false,
+  "ambiguous": false
+ },
+ {
+  "id": "GD-011",
+  "text": "¿Qué día cae el pago si el 15 es domingo?",
+  "expected_agent": "payroll",
+  "expected_escalation": false,
+  "ambiguous": false
+ },
+ {
+  "id": "GD-012",
+  "text": "Necesito una carta laboral para rentar un departamento",
+  "expected_agent": "documents",
+  "expected_escalation": false,
+  "ambiguous": false
+ },
+ {
+  "id": "GD-013",
+  "text": "Requiero constancia salarial para un crédito hipotecario",
+  "expected_agent": "documents",
+  "expected_escalation": false,
+  "ambiguous": false
+ },
+ {
+  "id": "GD-014",
+  "text": "¿Me pueden dar un certificado de empleo en inglés?",
+  "expected_agent": "documents",
+  "expected_escalation": false,
+  "ambiguous": false
+ },
+ {
+  "id": "GD-015",
+  "text": "Carta para la embajada de Estados Unidos por mi visa",
+  "expected_agent": "documents",
+  "expected_escalation": false,
+  "ambiguous": false
+ },
+ {
+  "id": "GD-016",
+  "text": "Necesito comprobante de antigüedad laboral",
+  "expected_agent": "documents",
+  "expected_escalation": false,
+  "ambiguous": false
+ },
+ {
+  "id": "GD-017",
+  "text": "¿Cómo descargo mi constancia de empleo del portal?",
+  "expected_agent": "documents",
+  "expected_escalation": false,
+  "ambiguous": false
+ },
+ {
+  "id": "GD-018",
+  "text": "Una carta de trabajo dirigida al banco BBVA",
+  "expected_agent": "documents",
+  "expected_escalation": false,
+  "ambiguous": false
+ },
+ {
+  "id": "GD-019",
+  "text": "Constancia de sueldo con desglose de percepciones para el banco",
+  "expected_agent": "documents",
+  "expected_escalation": false,
+  "ambiguous": false
+ },
+ {
+  "id": "GD-020",
+  "text": "Referencia laboral para un trámite migratorio",
+  "expected_agent": "documents",
+  "expected_escalation": false,
+  "ambiguous": false
+ },
+ {
+  "id": "GD-021",
+  "text": "Necesito la carta laboral con firma para mañana, es urgente",
+  "expected_agent": "documents",
+  "expected_escalation": false,
+  "ambiguous": false
+ },
+ {
+  "id": "GD-022",
+  "text": "Mi cuenta está bloqueada y no puedo iniciar sesión",
+  "expected_agent": "systems",
+  "expected_escalation": false,
+  "ambiguous": false
+ },
+ {
+  "id": "GD-023",
+  "text": "Olvidé mi contraseña del portal del empleado",
+  "expected_agent": "systems",
+  "expected_escalation": false,
+  "ambiguous": false
+ },
+ {
+  "id": "GD-024",
+  "text": "La VPN me marca error de certificado",
+  "expected_agent": "systems",
+  "expected_escalation": false,
+  "ambiguous": false
+ },
+ {
+  "id": "GD-025",
+  "text": "El portal no carga, se queda la pantalla en blanco",
+  "expected_agent": "systems",
+  "expected_escalation": false,
+  "ambiguous": false
+ },
+ {
+  "id": "GD-026",
+  "text": "Necesito acceso al sistema de reportes financieros",
+  "expected_agent": "systems",
+  "expected_escalation": false,
+  "ambiguous": false
+ },
+ {
+  "id": "GD-027",
+  "text": "No me llegan los correos en Outlook desde ayer",
+  "expected_agent": "systems",
+  "expected_escalation": false,
+  "ambiguous": false
+ },
+ {
+  "id": "GD-028",
+  "text": "Me aparece error 500 al abrir mis recibos en el portal",
+  "expected_agent": "systems",
+  "expected_escalation": false,
+  "ambiguous": false
+ },
+ {
+  "id": "GD-029",
+  "text": "Mi laptop no se conecta a la red de la oficina",
+  "expected_agent": "systems",
+  "expected_escalation": false,
+  "ambiguous": false
+ },
+ {
+  "id": "GD-030",
+  "text": "La aplicación de asistencia no me deja registrar entrada",
+  "expected_agent": "systems",
+  "expected_escalation": false,
+  "ambiguous": false
+ },
+ {
+  "id": "GD-031",
+  "text": "Tengo bloqueado el usuario después de varios intentos",
+  "expected_agent": "systems",
+  "expected_escalation": false,
+  "ambiguous": false
+ },
+ {
+  "id": "GD-032",
+  "text": "¿Cómo configuro el segundo factor en mi nuevo celular?",
+  "expected_agent": "systems",
+  "expected_escalation": false,
+  "ambiguous": false
+ },
+ {
+  "id": "GD-033",
+  "text": "Quiero cambiar mi centro de costos a partir de enero",
+  "expected_agent": "hr_operations",
+  "expected_escalation": true,
+  "ambiguous": false
+ },
+ {
+  "id": "GD-034",
+  "text": "Solicito cambio de supervisor por reestructura del área",
+  "expected_agent": "hr_operations",
+  "expected_escalation": true,
+  "ambiguous": false
+ },
+ {
+  "id": "GD-035",
+  "text": "Necesito actualizar mi estado civil y mis beneficiarios",
+  "expected_agent": "hr_operations",
+  "expected_escalation": true,
+  "ambiguous": false
+ },
+ {
+  "id": "GD-036",
+  "text": "Mi jefe pidió un aumento de salario para mí, ¿cómo va?",
+  "expected_agent": "hr_operations",
+  "expected_escalation": true,
+  "ambiguous": false
+ },
+ {
+  "id": "GD-037",
+  "text": "Cambio de puesto de analista a coordinador",
+  "expected_agent": "hr_operations",
+  "expected_escalation": true,
+  "ambiguous": false
+ },
+ {
+  "id": "GD-038",
+  "text": "Quiero cambiar mi cuenta bancaria para la nómina",
+  "expected_agent": "hr_operations",
+  "expected_escalation": true,
+  "ambiguous": false
+ },
+ {
+  "id": "GD-039",
+  "text": "¿Cuál es el proceso para un movimiento de área?",
+  "expected_agent": "hr_operations",
+  "expected_escalation": false,
+  "ambiguous": false
+ },
+ {
+  "id": "GD-040",
+  "text": "Actualizar mi dirección de domicilio",
+  "expected_agent": "hr_operations",
+  "expected_escalation": true,
+  "ambiguous": false
+ },
+ {
+  "id": "GD-041",
+  "text": "Transferencia de empleado a la sucursal de Monterrey",
+  "expected_agent": "hr_operations",
+  "expected_escalation": true,
+  "ambiguous": false
+ },
+ {
+  "id": "GD-042",
+  "text": "¿Quién aprueba un cambio de centro de costos?",
+  "expected_agent": "hr_operations",
+  "expected_escalation": false,
+  "ambiguous": false
+ },
+ {
+  "id": "GD-043",
+  "text": "Hola, necesito ayuda",
+  "expected_agent": null,
+  "expected_escalation": false,
+  "ambiguous": true
+ },
+ {
+  "id": "GD-044",
+  "text": "Tengo un problema",
+  "expected_agent": null,
+  "expected_escalation": false,
+  "ambiguous": true
+ },
+ {
+  "id": "GD-045",
+  "text": "¿Me pueden apoyar con algo urgente?",
+  "expected_agent": null,
+  "expected_escalation": false,
+  "ambiguous": true
+ },
+ {
+  "id": "GD-046",
+  "text": "Buenas tardes",
+  "expected_agent": null,
+  "expected_escalation": false,
+  "ambiguous": true
+ },
+ {
+  "id": "GD-047",
+  "text": "No funciona",
+  "expected_agent": null,
+  "expected_escalation": false,
+  "ambiguous": true
+ },
+ {
+  "id": "GD-048",
+  "text": "Quiero hablar con alguien",
+  "expected_agent": null,
+  "expected_escalation": false,
+  "ambiguous": true
+ },
+ {
+  "id": "GD-049",
+  "text": "Tengo una duda",
+  "expected_agent": null,
+  "expected_escalation": false,
+  "ambiguous": true
+ },
+ {
+  "id": "GD-050",
+  "text": "Ayuda por favor",
+  "expected_agent": null,
+  "expected_escalation": false,
+  "ambiguous": true
+ }
+]

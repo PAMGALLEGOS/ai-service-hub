@@ -1,0 +1,23 @@
+name: CI
+on:
+  pull_request:
+  push:
+    branches: [main]
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: { python-version: "3.12" }
+      - run: pip install -r requirements-dev.txt bandit==1.9.4 pip-audit==2.10.1
+      - name: Pruebas y cobertura (mínimo 60 %)
+        run: pytest --cov=src --cov-fail-under=60 --cov-report=term
+      - name: Análisis estático de seguridad
+        run: bandit -q -r src -ll
+      - name: Vulnerabilidades en dependencias
+        run: pip-audit -r requirements.txt || true
+      - uses: actions/setup-node@v4
+        with: { node-version: "22" }
+      - name: Build del frontend
+        run: cd web && npm ci && npm run build

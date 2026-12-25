@@ -1,0 +1,74 @@
+[
+ {
+  "id": "RG-01",
+  "question": "¿Qué días se paga la nómina?",
+  "agent": "payroll",
+  "expected_doc": "KB-PAY-01"
+ },
+ {
+  "id": "RG-02",
+  "question": "¿Dónde descargo mis recibos de nómina?",
+  "agent": "payroll",
+  "expected_doc": "KB-PAY-02"
+ },
+ {
+  "id": "RG-03",
+  "question": "¿Cuándo se pagan las horas extra?",
+  "agent": "payroll",
+  "expected_doc": "KB-PAY-04"
+ },
+ {
+  "id": "RG-04",
+  "question": "¿Cómo genero mi carta laboral?",
+  "agent": "documents",
+  "expected_doc": "KB-DOC-01"
+ },
+ {
+  "id": "RG-05",
+  "question": "¿Cuánto tarda una constancia salarial?",
+  "agent": "documents",
+  "expected_doc": "KB-DOC-02"
+ },
+ {
+  "id": "RG-06",
+  "question": "¿Qué necesito para la carta de visa?",
+  "agent": "documents",
+  "expected_doc": "KB-DOC-03"
+ },
+ {
+  "id": "RG-07",
+  "question": "Mi cuenta se bloqueó, ¿cuándo se desbloquea?",
+  "agent": "systems",
+  "expected_doc": "KB-SYS-01"
+ },
+ {
+  "id": "RG-08",
+  "question": "La VPN se desconecta, ¿qué hago?",
+  "agent": "systems",
+  "expected_doc": "KB-SYS-03"
+ },
+ {
+  "id": "RG-09",
+  "question": "¿Cómo pido acceso a un sistema?",
+  "agent": "systems",
+  "expected_doc": "KB-SYS-04"
+ },
+ {
+  "id": "RG-10",
+  "question": "¿Quién puede solicitar un cambio de salario?",
+  "agent": "hr_operations",
+  "expected_doc": "KB-HR-01"
+ },
+ {
+  "id": "RG-11",
+  "question": "¿Qué se necesita para cambiar de centro de costos?",
+  "agent": "hr_operations",
+  "expected_doc": "KB-HR-02"
+ },
+ {
+  "id": "RG-12",
+  "question": "¿Cómo cambio mi cuenta bancaria de nómina?",
+  "agent": "hr_operations",
+  "expected_doc": "KB-HR-03"
+ }
+]
