@@ -69,23 +69,19 @@ DEFAULT_RULES: tuple[Rule, ...] = (
 )
 
 
-def evaluate(inp: RuleInput, min_confidence: float = 0.6, rules: tuple[Rule, ...] = DEFAULT_RULES) -> RuleDecision:
+PRIORITY_RANK = {"low": 0, "medium": 1, "high": 2, "critical": 3}
+
+
+def _apply_rules(inp: RuleInput, rules: tuple[Rule, ...]) -> RuleDecision:
+    """Decisión que corresponde al caso cuando ya hay un agente identificado con confianza."""
     text = normalize(inp.text)
 
-    # 1) Baja confianza o sin agente: no se asigna a ciegas, se pide aclaración.
-    if not inp.agent_key or inp.confidence < min_confidence:
-        return RuleDecision("low", 72, False, "clarify", "PR-AMB",
-                            f"Confianza {inp.confidence:.2f} menor al umbral {min_confidence:.2f}")
-    if inp.missing_info:
-        return RuleDecision("medium", 48, False, "clarify", "PR-MIS",
-                            "Falta información: " + ", ".join(inp.missing_info))
-
-    # 2) Petición de cambio sobre nómina o datos de RH: siempre aprobación humana.
+    # Petición de cambio sobre nómina o datos de RH: siempre aprobación humana.
     if inp.change_request and inp.agent_key in ("payroll", "hr_operations"):
         return RuleDecision("high", 24, True, "escalate", "PR-003",
                             "Cambio sensible de datos maestros (requiere aprobación)")
 
-    # 3) Primera regla que aplica (por palabra clave y luego por categoría).
+    # Primera regla que aplica (por palabra clave y luego por categoría).
     for rule in rules:
         by_keyword = bool(rule.keywords) and any(normalize(k) in text for k in rule.keywords)
         by_category = rule.category_key is not None and rule.category_key == inp.agent_key and not rule.keywords
@@ -95,3 +91,23 @@ def evaluate(inp: RuleInput, min_confidence: float = 0.6, rules: tuple[Rule, ...
             action = "escalate" if requires_approval else "resolve"
             return RuleDecision(rule.priority, rule.sla_hours, requires_approval, action, rule.code, rule.description)
     raise RuntimeError("Sin regla por defecto")  # pragma: no cover
+
+
+def evaluate(inp: RuleInput, min_confidence: float = 0.6, rules: tuple[Rule, ...] = DEFAULT_RULES) -> RuleDecision:
+    # 1) Baja confianza o sin agente: no se asigna a ciegas, se pide aclaración.
+    if not inp.agent_key or inp.confidence < min_confidence:
+        return RuleDecision("low", 72, False, "clarify", "PR-AMB",
+                            f"Confianza {inp.confidence:.2f} menor al umbral {min_confidence:.2f}")
+
+    decision = _apply_rules(inp, rules)
+    if not inp.missing_info:
+        return decision
+
+    # 2) Faltan datos: se piden, pero la urgencia del caso se conserva. Un pago no recibido
+    #    sigue siendo crítico aunque falte el número de empleado. La aprobación, si aplica,
+    #    se decide al volver a evaluar el caso con los datos completos.
+    missing = "Falta información: " + ", ".join(inp.missing_info)
+    if PRIORITY_RANK[decision.priority] > PRIORITY_RANK["medium"]:
+        return RuleDecision(decision.priority, decision.sla_hours, False, "clarify", decision.rule_code,
+                            f"{decision.reason}. {missing}")
+    return RuleDecision("medium", 48, False, "clarify", "PR-MIS", missing)
