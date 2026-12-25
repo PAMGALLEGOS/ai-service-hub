@@ -11,3 +11,6 @@ El LLM solo propone agente, confianza y si la solicitud pide un cambio. Un motor
 ## Consecuencias
 - Positivas: mismas entradas producen siempre la misma salida; 100 % de cobertura de pruebas en reglas; cada decisión queda en `ticket_history` con el código de regla.
 - Negativas: las reglas por palabra clave requieren mantenimiento; se revisan con el equipo funcional.
+
+## Actualización: la falta de datos no baja la prioridad
+Antes, si faltaba un dato, el caso pasaba siempre a prioridad media (48 h), aunque fuera un pago no recibido. Ahora se pide el dato y se conserva la prioridad de la regla que corresponde: un pago no recibido sigue siendo crítico (4 h).

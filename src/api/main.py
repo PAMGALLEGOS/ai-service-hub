@@ -70,4 +70,7 @@ if static.exists():
                     return FileResponse(c)
         if path.startswith("api/"):
             return JSONResponse({"detail": "No encontrado"}, status_code=404)
-        return FileResponse(static / "404.html" if (static / "404.html").exists() else static / "index.html", status_code=404 if path else 200)
+        if not path:
+            return FileResponse(static / "index.html")
+        not_found = static / "404.html"
+        return FileResponse(not_found if not_found.exists() else static / "index.html", status_code=404)

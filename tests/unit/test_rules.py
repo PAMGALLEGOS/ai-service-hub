@@ -25,6 +25,18 @@ def test_missing_info_asks_clarification():
     assert d.action == "clarify" and d.rule_code == "PR-MIS"
 
 
+@pytest.mark.parametrize("text", ["No me pagaron la quincena", "No me llegó el depósito"])
+def test_missing_info_keeps_critical_priority(text):
+    d = evaluate(ri("payroll", text, missing=["número de empleado"]))
+    assert (d.priority, d.sla_hours, d.rule_code, d.action) == ("critical", 4, "PR-001", "clarify")
+    assert "número de empleado" in d.reason
+
+
+def test_missing_info_on_sensitive_change_keeps_priority_and_asks_first():
+    d = evaluate(ri("hr_operations", "Quiero cambiar mi centro de costos", missing=["fecha efectiva"], change=True))
+    assert (d.priority, d.sla_hours, d.rule_code, d.action, d.requires_approval) == ("high", 24, "PR-003", "clarify", False)
+
+
 def test_payment_not_received_is_critical():
     d = evaluate(ri("payroll", "No me pagaron la quincena"))
     assert (d.priority, d.sla_hours, d.rule_code, d.action) == ("critical", 4, "PR-001", "resolve")
