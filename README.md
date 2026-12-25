@@ -4,6 +4,12 @@ Mesa de servicio inteligente para equipos de Shared Services. El empleado escrib
 
 > Proyecto académico. **Todos los datos son sintéticos** (empresa ficticia Nova Corp). No usa información corporativa real.
 
+## Demo
+
+**Demo disponible a solicitud.** La aplicación en la nube permanece cerrada para proteger las cuentas de demostración y el costo del modelo de IA. Si quieres verla, [escríbeme por LinkedIn](https://www.linkedin.com/in/pamella-gallegos-rodriguez-74a8ba170/) y la vemos en una llamada.
+
+También puedes probarla en tu equipo, sin costo, con los pasos de instalación local.
+
 ## Arquitectura (resumen)
 
 Un solo servicio en **Cloud Run**: FastAPI expone la API `/api/v1` y sirve el frontend Next.js exportado. PostgreSQL (Supabase) guarda usuarios, tickets, mensajes, reglas, base de conocimiento con embeddings y auditoría. Gemini clasifica y redacta; las reglas de prioridad y autorización son código auditable. Secretos en Secret Manager.
@@ -62,7 +68,7 @@ Define antes el ID de tu proyecto: `$env:ASH_GCP_PROJECT = "tu-proyecto"`. En un
 
 ## Resultados
 
-42 pruebas automáticas (unitarias e integración) pasan con el modo `mock`, que no usa el modelo real. La precisión del Router con Gemini todavía no se ha medido de forma sistemática: se puede ejecutar la evaluación desde `/admin/analytics`, con los casos sintéticos de `data/eval/`.
+45 pruebas automáticas (unitarias e integración) pasan con el modo `mock`, que no usa el modelo real. La precisión del Router con Gemini todavía no se ha medido de forma sistemática: se puede ejecutar la evaluación desde `/admin/analytics`, con los casos sintéticos de `data/eval/`.
 
 ## Limitaciones conocidas
 
@@ -75,7 +81,7 @@ Define antes el ID de tu proyecto: `$env:ASH_GCP_PROJECT = "tu-proyecto"`. En un
 
 - **Pam Gallegos:** idea, requerimientos, reglas de negocio, decisiones, despliegue y validación funcional.
 - **ChatGPT:** apoyo en estrategia, revisión de arquitectura y control de calidad.
-- **Claude:** apoyo en código, automatización, pruebas técnicas y documentación.
+- **Claude:** implementación técnica: código, infraestructura como scripts, automatización, pruebas y documentación.
 
 ## Reutilización y atribución
 
