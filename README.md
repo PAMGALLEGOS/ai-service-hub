@@ -6,7 +6,7 @@ Mesa de servicio inteligente para equipos de Shared Services. El empleado escrib
 
 ## Demo
 
-**Demo disponible a solicitud.** La aplicación en la nube permanece cerrada para proteger las cuentas de demostración y el costo del modelo de IA. Si quieres verla, [escríbeme por LinkedIn](https://www.linkedin.com/in/pamella-gallegos-rodriguez-74a8ba170/) y la recorremos juntos en una llamada.
+**Demo disponible a solicitud.** La aplicación en la nube permanece cerrada para proteger las cuentas de demostración y el costo del modelo de IA. Si quieres verla, [escríbeme por LinkedIn](https://www.linkedin.com/in/pamella-gallegos-rodriguez-74a8ba170/) y la vemos en una llamada.
 
 También puedes probarla en tu equipo, sin costo, con los pasos de instalación local.
 
@@ -81,7 +81,7 @@ Define antes el ID de tu proyecto: `$env:ASH_GCP_PROJECT = "tu-proyecto"`. En un
 
 - **Pam Gallegos:** idea, requerimientos, reglas de negocio, decisiones, despliegue y validación funcional.
 - **ChatGPT:** apoyo en estrategia, revisión de arquitectura y control de calidad.
-- **Claude:** apoyo en código, automatización, pruebas técnicas y documentación.
+- **Claude:** implementación técnica: código, infraestructura como scripts, automatización, pruebas y documentación.
 
 ## Reutilización y atribución
 
